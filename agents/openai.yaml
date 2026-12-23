@@ -1,0 +1,4 @@
+interface:
+  display_name: "大语言模型课程"
+  short_description: "管理大模型课程的离线评测、调用预算、网页复演与交付证据"
+  default_prompt: "用 $llm-coursework 核对本次大语言模型作业的测试、评测口径和复演证据。"
